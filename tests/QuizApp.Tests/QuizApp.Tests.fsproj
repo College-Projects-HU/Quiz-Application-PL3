@@ -1,0 +1,25 @@
+<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <OutputType>Exe</OutputType>
+    <TargetFramework>net10.0-windows</TargetFramework>
+    <UseWindowsForms>true</UseWindowsForms>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <ProjectReference Include="..\..\src\QuizApp\QuizApp.fsproj" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <Compile Include="Check.fs" />
+    <Compile Include="QuestionBankTests.fs" />
+    <Compile Include="AnswerCheckerTests.fs" />
+    <Compile Include="ScoringTests.fs" />
+    <Compile Include="QuizFlowTests.fs" />
+    <Compile Include="QuizSimulationTests.fs" />
+    <Compile Include="ResultsTests.fs" />
+    <Compile Include="QuizFormTests.fs" />
+    <Compile Include="Main.fs" />
+  </ItemGroup>
+
+</Project>

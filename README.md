@@ -21,6 +21,19 @@ Run the test suite:
 ```bash
 dotnet run --project tests/QuizApp.Tests
 ```
+## Screenshots
+
+| Welcome | Question |
+|---|---|
+| ![Welcome](screenshots/welcome.png) | ![Question](screenshots/question.png) |
+
+| Feedback | Written question |
+|---|---|
+| ![Feedback](screenshots/feedback.png) | ![Written](screenshots/written.png) |
+
+| Results |
+|---|
+| ![Results](screenshots/results.png) |
 
 ## Project Structure
 
@@ -45,12 +58,12 @@ dotnet run --project tests/QuizApp.Tests
 
 ## Team Ownership
 
-| # | Name | Part |
-|---|---|---|
-| 1 | NAME 1 | `Domain.fs`, solution file, `README.md`, `QuizSimulationTests.fs` |
-| 2 | NAME 2 | `QuestionBank.fs` and `QuestionBankTests.fs` |
-| 3 | NAME 3 | `AnswerChecker.fs` and `AnswerCheckerTests.fs` |
-| 4 | NAME 4 | `Scoring.fs` and `ScoringTests.fs` |
-| 5 | NAME 5 | `QuizFlow.fs`, test project setup (`Check.fs`, `Main.fs`), and `QuizFlowTests.fs` |
-| 6 | NAME 6 | `Results.fs` and `ResultsTests.fs` |
-| 7 | NAME 7 | GUI: `Theme.fs`, `QuizForm.fs`, `Program.fs`, and `QuizFormTests.fs` |
+| # | Name | GitHub | Part |
+|---|---|---|---|
+| 1 | Rahma Shaban | [@Rahma-Shaban](https://github.com/Rahma-Shaban) | `Domain.fs`, solution file, `README.md`, `QuizSimulationTests.fs` |
+| 2 | Abdelrahman Nader | [@abdunader](https://github.com/abdunader) | `QuestionBank.fs` and `QuestionBankTests.fs` |
+| 3 | Ahmed Hany | [@Ahmedhany156](https://github.com/Ahmedhany156) | `AnswerChecker.fs` and `AnswerCheckerTests.fs` |
+| 4 | Kareem Ayman | [@KareemDeif](https://github.com/KareemDeif) | `Scoring.fs` and `ScoringTests.fs` |
+| 5 | Ahmed Adel | [@drghamy](https://github.com/drghamy) | `QuizFlow.fs`, test project setup (`Check.fs`, `Main.fs`), and `QuizFlowTests.fs` |
+| 6 | Ahmed Magdy | [@ahmed-magdy-gitt](https://github.com/ahmed-magdy-gitt) | `Results.fs` and `ResultsTests.fs` |
+| 7 | Ebrahim | [@Ebrahim1001](https://github.com/Ebrahim1001) | GUI: `Theme.fs`, `QuizForm.fs`, `Program.fs`, and `QuizFormTests.fs` |

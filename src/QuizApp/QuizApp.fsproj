@@ -1,9 +1,12 @@
 <Project Sdk="Microsoft.NET.Sdk">
 
   <PropertyGroup>
-    <OutputType>WinExe</OutputType>
-    <TargetFramework>net10.0-windows</TargetFramework>
-    <UseWindowsForms>true</UseWindowsForms>
+    <TargetFramework Condition="'$(OS)' == 'Windows_NT'">net10.0-windows</TargetFramework>
+    <TargetFramework Condition="'$(OS)' != 'Windows_NT'">net10.0</TargetFramework>
+    <OutputType Condition="'$(OS)' == 'Windows_NT'">WinExe</OutputType>
+    <OutputType Condition="'$(OS)' != 'Windows_NT'">Exe</OutputType>
+    <UseWindowsForms Condition="'$(OS)' == 'Windows_NT'">true</UseWindowsForms>
+    <DefineConstants Condition="'$(OS)' == 'Windows_NT'">$(DefineConstants);WINDOWS_FORMS</DefineConstants>
   </PropertyGroup>
 
   <ItemGroup>
@@ -13,9 +16,15 @@
     <Compile Include="Scoring.fs" />
     <Compile Include="QuizFlow.fs" />
     <Compile Include="Results.fs" />
-    <Compile Include="Theme.fs" />
-    <Compile Include="QuizForm.fs" />
+    <Compile Include="LinuxQuizWindow.fs" Condition="'$(OS)' != 'Windows_NT'" />
+    <Compile Include="Theme.fs" Condition="'$(OS)' == 'Windows_NT'" />
+    <Compile Include="QuizForm.fs" Condition="'$(OS)' == 'Windows_NT'" />
     <Compile Include="Program.fs" />
+  </ItemGroup>
+
+  <ItemGroup Condition="'$(OS)' != 'Windows_NT'">
+    <PackageReference Include="Avalonia.Desktop" Version="12.2.1" />
+    <PackageReference Include="Avalonia.Themes.Fluent" Version="12.2.1" />
   </ItemGroup>
 
 </Project>
